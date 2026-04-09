@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: black;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.logo i:hover {
+  animation: flutuar 1s infinite;
+}
+
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #c311c9;
+}
+
+.btn-duvidas {
+  background: #c311c9;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-size: cover;
+  background-position: center;
+
+  animation: trocarBg 28s infinite ease-in-out;     
+  
+}
+
+@keyframes trocarBg {
+  0%,25% {
+    background-image: url('cherry-blossoms-spring-chureito-pagoda-fuji-mountain-sunset-japan.jpg');
+  }
+  26%,50% {
+    background-image: url('young-woman-visiting-pyramids-egypt.jpg');
+  }
+  51%,75% {
+    background-image: url('place-flying-sunset-sky.jpg');
+  }
+  76%,100% {
+    background-image: url('egyptian-wall-with-hieroglyphs.jpg');
+  }
+}
+
+/* SEÇÕES */
+section {
+  padding: 80px 20px;
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #c311c9;
+  padding: 30px;
+  width: 220px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* SOBRE */
+.sobre {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.sobre .imagem {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  animation: trocarImagem 28s infinite;
+}
+
+@keyframes trocarImagem {
+  0%,25% {
+    background-image: url('airplane-window-with-blue-sky-wing.jpg');
+  }
+  26%,50% {
+    background-image: url('airplane-sunset.jpg');
+  }
+  51%,75% {
+    background-image: url('cherry-blossoms-spring-chureito-pagoda-fuji-mountain-sunset-japan.jpg');
+  }
+  76%,100% {
+    background-image: url('egyptian-wall-with-hieroglyphs.jpg');
+  }
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  padding: 20px;
+}
+
+/* AVIÃO */
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  nav {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}
